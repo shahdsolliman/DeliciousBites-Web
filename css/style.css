@@ -1,0 +1,359 @@
+/* ================== Global Styles START ================== */
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    padding-top: 70px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+}
+
+::selection {
+    background-color: #800020;
+    color: #ffffff;
+}
+
+::-moz-selection {
+    background-color: #800020;
+    color: #ffffff;
+}
+
+/* ================== Global Styles END ================== */
+
+
+/* ================== Navbar START ================== */
+.navbar {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    color: #8B0000 !important;
+}
+
+.nav-link {
+    padding: 8px 15px;
+    font-weight: 600;
+    color: #333;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link.active {
+    color: #8B0000;
+}
+
+.navbar .nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 2px;
+    background-color: #8B0000;
+}
+
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0%;
+    height: 2px;
+    background-color: #8B0000;
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #8B0000;
+}
+
+.navbar .nav-link:hover::after {
+    width: 80%;
+}
+
+/* ================== Navbar END ================== */
+
+
+/* =================== Hero Buttons START =================== */
+.home-btn {
+    color: white;
+    background-color: #8B0000;
+    border-radius: 8px;
+    border: #8B0000 2px solid;
+    width: auto !important;
+    min-width: 150px;
+}
+
+.home2-btn {
+    color: white;
+    border-radius: 8px;
+    border: white 2px solid;
+    width: auto !important;
+    min-width: 150px;
+}
+
+.home-btn:hover {
+    background-color: white;
+    color: #8B0000;
+}
+
+.home2-btn:hover {
+    background-color: white;
+    color: #4B5563;
+}
+
+/* =================== Hero Buttons END =================== */
+
+
+/* =================== Products Section START =================== */
+#products h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+}
+
+.card {
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    overflow: hidden;
+    border: none;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1.2rem 1rem;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    margin-bottom: 1.25rem;
+    line-height: 1.5;
+    color: #4B5563;
+}
+
+.price {
+    color: #8B0000;
+    font-weight: 500;
+}
+
+.card-btn {
+    background-color: white;
+    color: #8B0000;
+    border: #8B0000 2px solid;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    padding: 6px 14px;
+    transition: all 0.3s ease;
+}
+
+.card-btn:hover {
+    color: white;
+    background-color: #8B0000;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* =================== Products Section END =================== */
+
+
+/* =================== Story Section START =================== */
+.story-img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* =================== Story Section END =================== */
+
+
+/* =================== Review Section START =================== */
+.rev-card {
+    background-color: white;
+    width: 70%;
+    max-width: 700px;
+    border-radius: 12px;
+    margin: auto;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 2rem;
+}
+
+.rev-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.rev-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #8B0000;
+}
+
+/* =================== Review Section END =================== */
+
+
+/* =================== Footer Section START =================== */
+.footer-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.65);
+    transition: color 0.2s ease;
+    cursor: pointer;
+}
+
+.footer-links a:hover,
+.footer-links a:focus {
+    color: #D97706 !important;
+    text-decoration: none;
+}
+
+.footer-links a i {
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover i {
+    color: #D97706 !important;
+}
+
+/* =================== Footer Section END =================== */
+
+
+/* =================== Buttons START =================== */
+.btn-burgundy {
+    background-color: #8B0000;
+}
+
+.btn-burgundy:hover {
+    background-color: #a00000;
+}
+
+/* =================== Buttons END =================== */
+
+
+/* =================== Tags START =================== */
+.category-tag {
+    background-color: #f3f4f6;
+    color: #8B0000;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+}
+
+/* =================== Tags END =================== */
+
+
+/* =================== Text & Typography START =================== */
+.lead {
+    font-size: 1rem;
+}
+
+.mission p,
+.story p,
+.card-team p,
+.contact p {
+    font-size: 1.1rem;
+}
+
+/* =================== Text & Typography END =================== */
+
+
+/* =================== Icons START =================== */
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: #8B0000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.team-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.icon-circle-contact {
+    width: 45px;
+    height: 45px;
+    background-color: #8B0000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =================== Icons END =================== */
+
+
+/* =================== Form Placeholder START =================== */
+input::placeholder,
+textarea::placeholder {
+    font-size: 0.85rem;
+}
+
+/* =================== Form Placeholder END =================== */
+
+
+/* =================== Contact Links START =================== */
+.contact-link {
+    color: #4B5563;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+    color: #8B0000;
+}
+
+/* =================== Contact Links END =================== */
+
+
+/* =================== Form Focus START =================== */
+.form-control:focus {
+    border-color: #8B0000;
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(139, 0, 0, 0.25);
+}
+
+/* =================== Form Focus END =================== */
+
